@@ -39,3 +39,10 @@ Her ekip üyesi, çalıştırdığı planlayıcının çıktısını aşağıdak
     "basarisizlik_nedeni": null
   }
 ]
+```
+
+## 3. Arama ve zaman alanlari
+- `arama_emegi`: Arama sirasinda yapilan uygunluk (`UygunlukHesapla`) degerlendirmesi sayisi.
+- `egitim_suresi_sn`: Populasyon olusturma, evrim, onarma ve uygunluk degerlendirmeleri icin harcanan sure.
+- `cikarim_suresi_sn`: Secilen son planin ortak STRIPS motoruyla simule edilip dogrulanmasi icin harcanan sure; egitim suresine dahil edilmez.
+- `toplam_duvar_saati_sn`: Egitim ve cikarim surelerinin toplami.

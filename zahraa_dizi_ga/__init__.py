@@ -7,6 +7,7 @@ from .kisitsiz_dizi_ga import (
     KisitsizDiziGAPlanlayici,
     Mutasyon,
 )
+from .hibrit_dizi_ga import HibritDiziGAPlanlayici
 from .plan_isleme_stratejileri import (
     Onarma,
     PlanIslemeSonucu,
@@ -18,6 +19,7 @@ __all__ = [
     "Caprazlama",
     "DiziDegerlendirici",
     "EylemDizisiKromozomu",
+    "HibritDiziGAPlanlayici",
     "KisitsizDiziGAPlanlayici",
     "Mutasyon",
     "Onarma",

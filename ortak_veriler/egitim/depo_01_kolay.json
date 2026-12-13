@@ -1,0 +1,58 @@
+{
+  "problem_id": "depo_01_kolay",
+  "alan_adi": "DepoRobotu",
+  "zorluk_seviyesi": "kolay",
+  "veri_seti_turu": "egitim",
+  "nesneler": ["R1", "Paket1", "YuklemeAlani", "Koridor1", "RafA"],
+  "baslangic_durumu": [
+    "Konum(R1, YuklemeAlani)",
+    "RobotBos(R1)",
+    "PaketKonum(Paket1, YuklemeAlani)",
+    "Bagli(YuklemeAlani, Koridor1)",
+    "Bagli(Koridor1, YuklemeAlani)",
+    "Bagli(Koridor1, RafA)",
+    "Bagli(RafA, Koridor1)"
+  ],
+  "hedef_durumu": [
+    "PaketKonum(Paket1, RafA)",
+    "RobotBos(R1)"
+  ],
+  "eylem_semalari": [
+    {
+      "eylem_adi": "GIT",
+      "parametreler": ["?r", "?nereden", "?nereye"],
+      "on_kosullar": ["Konum(?r, ?nereden)", "Bagli(?nereden, ?nereye)"],
+      "eklenen_etkiler": ["Konum(?r, ?nereye)"],
+      "silinen_etkiler": ["Konum(?r, ?nereden)"],
+      "maliyet": 1.0
+    },
+    {
+      "eylem_adi": "PAKET_AL",
+      "parametreler": ["?r", "?p", "?yer"],
+      "on_kosullar": ["Konum(?r, ?yer)", "PaketKonum(?p, ?yer)", "RobotBos(?r)"],
+      "eklenen_etkiler": ["Tasiyor(?r, ?p)"],
+      "silinen_etkiler": ["PaketKonum(?p, ?yer)", "RobotBos(?r)"],
+      "maliyet": 1.5
+    },
+    {
+      "eylem_adi": "PAKET_BIRAK",
+      "parametreler": ["?r", "?p", "?yer"],
+      "on_kosullar": ["Konum(?r, ?yer)", "Tasiyor(?r, ?p)"],
+      "eklenen_etkiler": ["PaketKonum(?p, ?yer)", "RobotBos(?r)"],
+      "silinen_etkiler": ["Tasiyor(?r, ?p)"],
+      "maliyet": 1.5
+    }
+  ],
+  "gecerli_eylem_havuzu": [
+    "GIT(R1, YuklemeAlani, Koridor1)",
+    "GIT(R1, Koridor1, YuklemeAlani)",
+    "GIT(R1, Koridor1, RafA)",
+    "GIT(R1, RafA, Koridor1)",
+    "PAKET_AL(R1, Paket1, YuklemeAlani)",
+    "PAKET_AL(R1, Paket1, Koridor1)",
+    "PAKET_AL(R1, Paket1, RafA)",
+    "PAKET_BIRAK(R1, Paket1, YuklemeAlani)",
+    "PAKET_BIRAK(R1, Paket1, Koridor1)",
+    "PAKET_BIRAK(R1, Paket1, RafA)"
+  ]
+}

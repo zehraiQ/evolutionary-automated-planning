@@ -1,0 +1,68 @@
+{
+  "problem_id": "bloklar_02_orta",
+  "alan_adi": "BloklarDunyasi",
+  "zorluk_seviyesi": "orta",
+  "veri_seti_turu": "test",
+  "nesneler": ["A", "B", "C", "D"],
+  "baslangic_durumu": [
+    "Uzerinde(A, B)",
+    "Uzerinde(B, C)",
+    "Masada(C)",
+    "Masada(D)",
+    "Bos(A)",
+    "Bos(D)",
+    "ElBos"
+  ],
+  "hedef_durumu": [
+    "Uzerinde(D, C)",
+    "Uzerinde(C, B)",
+    "Uzerinde(B, A)",
+    "Masada(A)"
+  ],
+  "eylem_semalari": [
+    {
+      "eylem_adi": "USTTEN_AL",
+      "parametreler": ["?x", "?y"],
+      "on_kosullar": ["Uzerinde(?x, ?y)", "Bos(?x)", "ElBos"],
+      "eklenen_etkiler": ["Tutuyor(?x)", "Bos(?y)"],
+      "silinen_etkiler": ["Uzerinde(?x, ?y)", "Bos(?x)", "ElBos"],
+      "maliyet": 1.0
+    },
+    {
+      "eylem_adi": "MASAYA_KOY",
+      "parametreler": ["?x"],
+      "on_kosullar": ["Tutuyor(?x)"],
+      "eklenen_etkiler": ["Masada(?x)", "Bos(?x)", "ElBos"],
+      "silinen_etkiler": ["Tutuyor(?x)"],
+      "maliyet": 1.0
+    },
+    {
+      "eylem_adi": "YERDEN_AL",
+      "parametreler": ["?x"],
+      "on_kosullar": ["Masada(?x)", "Bos(?x)", "ElBos"],
+      "eklenen_etkiler": ["Tutuyor(?x)"],
+      "silinen_etkiler": ["Masada(?x)", "Bos(?x)", "ElBos"],
+      "maliyet": 1.0
+    },
+    {
+      "eylem_adi": "USTUNE_KOY",
+      "parametreler": ["?x", "?y"],
+      "on_kosullar": ["Tutuyor(?x)", "Bos(?y)"],
+      "eklenen_etkiler": ["Uzerinde(?x, ?y)", "Bos(?x)", "ElBos"],
+      "silinen_etkiler": ["Tutuyor(?x)", "Bos(?y)"],
+      "maliyet": 1.0
+    }
+  ],
+  "gecerli_eylem_havuzu": [
+    "USTTEN_AL(A, B)", "USTTEN_AL(A, C)", "USTTEN_AL(A, D)",
+    "USTTEN_AL(B, A)", "USTTEN_AL(B, C)", "USTTEN_AL(B, D)",
+    "USTTEN_AL(C, A)", "USTTEN_AL(C, B)", "USTTEN_AL(C, D)",
+    "USTTEN_AL(D, A)", "USTTEN_AL(D, B)", "USTTEN_AL(D, C)",
+    "USTUNE_KOY(A, B)", "USTUNE_KOY(A, C)", "USTUNE_KOY(A, D)",
+    "USTUNE_KOY(B, A)", "USTUNE_KOY(B, C)", "USTUNE_KOY(B, D)",
+    "USTUNE_KOY(C, A)", "USTUNE_KOY(C, B)", "USTUNE_KOY(C, D)",
+    "USTUNE_KOY(D, A)", "USTUNE_KOY(D, B)", "USTUNE_KOY(D, C)",
+    "MASAYA_KOY(A)", "MASAYA_KOY(B)", "MASAYA_KOY(C)", "MASAYA_KOY(D)",
+    "YERDEN_AL(A)", "YERDEN_AL(B)", "YERDEN_AL(C)", "YERDEN_AL(D)"
+  ]
+}

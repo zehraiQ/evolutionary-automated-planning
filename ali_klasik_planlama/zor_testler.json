@@ -1,0 +1,60 @@
+[
+  {
+    "problem_id": "depo_02_zor",
+    "alan_adi": "DepoRobotu",
+    "bfs_sonuc": {
+      "problem_id": "depo_02_zor",
+      "alan_adi": "DepoRobotu",
+      "veri_seti_turu": "test",
+      "planlayici": "KlasikPlanlayici(bfs)",
+      "basarili_mi": true,
+      "hedefe_ulasildi_mi": true,
+      "plan": [
+        "GIT(R1, SarjIstasyonu, YuklemeAlani)",
+        "PAKET_AL(R1, Paket1, YuklemeAlani)",
+        "GIT(R1, YuklemeAlani, Koridor1)",
+        "GIT(R1, Koridor1, RafA)",
+        "PAKET_BIRAK(R1, Paket1, RafA)",
+        "GIT(R1, RafA, Koridor1)",
+        "GIT(R1, Koridor1, RafB)",
+        "PAKET_AL(R1, Paket2, RafB)",
+        "GIT(R1, RafB, Koridor1)",
+        "GIT(R1, Koridor1, YuklemeAlani)",
+        "PAKET_BIRAK(R1, Paket2, YuklemeAlani)",
+        "GIT(R1, YuklemeAlani, SarjIstasyonu)"
+      ],
+      "adim_sayisi": 12,
+      "toplam_maliyet": 14.0,
+      "genisletilen_dugum": 128,
+      "cikarim_suresi_sn": 0.001192,
+      "basarisizlik_nedeni": null
+    },
+    "astar_sonuc": {
+      "problem_id": "depo_02_zor",
+      "alan_adi": "DepoRobotu",
+      "veri_seti_turu": "test",
+      "planlayici": "KlasikPlanlayici(astar)",
+      "basarili_mi": true,
+      "hedefe_ulasildi_mi": true,
+      "plan": [
+        "GIT(R1, SarjIstasyonu, YuklemeAlani)",
+        "PAKET_AL(R1, Paket1, YuklemeAlani)",
+        "GIT(R1, YuklemeAlani, Koridor1)",
+        "GIT(R1, Koridor1, RafA)",
+        "PAKET_BIRAK(R1, Paket1, RafA)",
+        "GIT(R1, RafA, Koridor1)",
+        "GIT(R1, Koridor1, RafB)",
+        "PAKET_AL(R1, Paket2, RafB)",
+        "GIT(R1, RafB, Koridor1)",
+        "GIT(R1, Koridor1, YuklemeAlani)",
+        "PAKET_BIRAK(R1, Paket2, YuklemeAlani)",
+        "GIT(R1, YuklemeAlani, SarjIstasyonu)"
+      ],
+      "adim_sayisi": 12,
+      "toplam_maliyet": 14.0,
+      "genisletilen_dugum": 99,
+      "cikarim_suresi_sn": 0.000692,
+      "basarisizlik_nedeni": null
+    }
+  }
+]

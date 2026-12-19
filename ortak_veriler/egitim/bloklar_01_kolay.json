@@ -1,0 +1,74 @@
+{
+  "problem_id": "bloklar_01_kolay",
+  "alan_adi": "BloklarDunyasi",
+  "zorluk_seviyesi": "kolay",
+  "veri_seti_turu": "egitim",
+  "nesneler": ["A", "B", "C"],
+  "baslangic_durumu": [
+    "Uzerinde(A, B)",
+    "Masada(B)",
+    "Masada(C)",
+    "Bos(A)",
+    "Bos(C)",
+    "ElBos"
+  ],
+  "hedef_durumu": [
+    "Uzerinde(A, B)",
+    "Uzerinde(B, C)",
+    "Masada(C)"
+  ],
+  "eylem_semalari": [
+    {
+      "eylem_adi": "USTTEN_AL",
+      "parametreler": ["?x", "?y"],
+      "on_kosullar": ["Uzerinde(?x, ?y)", "Bos(?x)", "ElBos"],
+      "eklenen_etkiler": ["Tutuyor(?x)", "Bos(?y)"],
+      "silinen_etkiler": ["Uzerinde(?x, ?y)", "Bos(?x)", "ElBos"],
+      "maliyet": 1.0
+    },
+    {
+      "eylem_adi": "MASAYA_KOY",
+      "parametreler": ["?x"],
+      "on_kosullar": ["Tutuyor(?x)"],
+      "eklenen_etkiler": ["Masada(?x)", "Bos(?x)", "ElBos"],
+      "silinen_etkiler": ["Tutuyor(?x)"],
+      "maliyet": 1.0
+    },
+    {
+      "eylem_adi": "YERDEN_AL",
+      "parametreler": ["?x"],
+      "on_kosullar": ["Masada(?x)", "Bos(?x)", "ElBos"],
+      "eklenen_etkiler": ["Tutuyor(?x)"],
+      "silinen_etkiler": ["Masada(?x)", "Bos(?x)", "ElBos"],
+      "maliyet": 1.0
+    },
+    {
+      "eylem_adi": "USTUNE_KOY",
+      "parametreler": ["?x", "?y"],
+      "on_kosullar": ["Tutuyor(?x)", "Bos(?y)"],
+      "eklenen_etkiler": ["Uzerinde(?x, ?y)", "Bos(?x)", "ElBos"],
+      "silinen_etkiler": ["Tutuyor(?x)", "Bos(?y)"],
+      "maliyet": 1.0
+    }
+  ],
+  "gecerli_eylem_havuzu": [
+    "USTTEN_AL(A, B)",
+    "USTTEN_AL(A, C)",
+    "USTTEN_AL(B, A)",
+    "USTTEN_AL(B, C)",
+    "USTTEN_AL(C, A)",
+    "USTTEN_AL(C, B)",
+    "USTUNE_KOY(A, B)",
+    "USTUNE_KOY(A, C)",
+    "USTUNE_KOY(B, A)",
+    "USTUNE_KOY(B, C)",
+    "USTUNE_KOY(C, A)",
+    "USTUNE_KOY(C, B)",
+    "MASAYA_KOY(A)",
+    "MASAYA_KOY(B)",
+    "MASAYA_KOY(C)",
+    "YERDEN_AL(A)",
+    "YERDEN_AL(B)",
+    "YERDEN_AL(C)"
+  ]
+}

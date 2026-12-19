@@ -28,8 +28,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 19,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 9.6e-05,
-      "toplam_duvar_saati_sn": 9.6e-05,
+      "cikarim_suresi_sn": 9.4e-05,
+      "toplam_duvar_saati_sn": 9.4e-05,
       "basarisizlik_nedeni": null
     },
     "astar_sonuc": {
@@ -58,8 +58,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 19,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 8.5e-05,
-      "toplam_duvar_saati_sn": 8.5e-05,
+      "cikarim_suresi_sn": 7.5e-05,
+      "toplam_duvar_saati_sn": 7.5e-05,
       "basarisizlik_nedeni": null
     }
   },
@@ -96,8 +96,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 128,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.00066,
-      "toplam_duvar_saati_sn": 0.00066,
+      "cikarim_suresi_sn": 0.000646,
+      "toplam_duvar_saati_sn": 0.000646,
       "basarisizlik_nedeni": null
     },
     "astar_sonuc": {
@@ -130,8 +130,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 99,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.000538,
-      "toplam_duvar_saati_sn": 0.000538,
+      "cikarim_suresi_sn": 0.000531,
+      "toplam_duvar_saati_sn": 0.000531,
       "basarisizlik_nedeni": null
     }
   },
@@ -174,8 +174,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 1685,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.013347,
-      "toplam_duvar_saati_sn": 0.013347,
+      "cikarim_suresi_sn": 0.013259,
+      "toplam_duvar_saati_sn": 0.013259,
       "basarisizlik_nedeni": null
     },
     "astar_sonuc": {
@@ -214,8 +214,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 1098,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.007953,
-      "toplam_duvar_saati_sn": 0.007953,
+      "cikarim_suresi_sn": 0.007589,
+      "toplam_duvar_saati_sn": 0.007589,
       "basarisizlik_nedeni": null
     }
   }

@@ -16,8 +16,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000123,
-    "toplam_duvar_saati_sn": 0.000123,
+    "cikarim_suresi_sn": 0.000122,
+    "toplam_duvar_saati_sn": 0.000122,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -37,8 +37,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000106,
-    "toplam_duvar_saati_sn": 0.000106,
+    "cikarim_suresi_sn": 0.000103,
+    "toplam_duvar_saati_sn": 0.000103,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -58,8 +58,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000107,
-    "toplam_duvar_saati_sn": 0.000107,
+    "cikarim_suresi_sn": 0.000103,
+    "toplam_duvar_saati_sn": 0.000103,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -79,8 +79,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000102,
-    "toplam_duvar_saati_sn": 0.000102,
+    "cikarim_suresi_sn": 0.0001,
+    "toplam_duvar_saati_sn": 0.0001,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -100,8 +100,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 9.7e-05,
-    "toplam_duvar_saati_sn": 9.7e-05,
+    "cikarim_suresi_sn": 9.5e-05,
+    "toplam_duvar_saati_sn": 9.5e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -163,8 +163,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 9.9e-05,
-    "toplam_duvar_saati_sn": 9.9e-05,
+    "cikarim_suresi_sn": 9.2e-05,
+    "toplam_duvar_saati_sn": 9.2e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -184,8 +184,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 9.9e-05,
-    "toplam_duvar_saati_sn": 9.9e-05,
+    "cikarim_suresi_sn": 9.6e-05,
+    "toplam_duvar_saati_sn": 9.6e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -205,8 +205,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 9.7e-05,
-    "toplam_duvar_saati_sn": 9.7e-05,
+    "cikarim_suresi_sn": 9.5e-05,
+    "toplam_duvar_saati_sn": 9.5e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -254,8 +254,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.1e-05,
-    "toplam_duvar_saati_sn": 8.1e-05,
+    "cikarim_suresi_sn": 8e-05,
+    "toplam_duvar_saati_sn": 8e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -308,8 +308,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 32,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 6.6e-05,
-    "toplam_duvar_saati_sn": 6.6e-05,
+    "cikarim_suresi_sn": 6.5e-05,
+    "toplam_duvar_saati_sn": 6.5e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -329,8 +329,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 7.8e-05,
-    "toplam_duvar_saati_sn": 7.8e-05,
+    "cikarim_suresi_sn": 7.7e-05,
+    "toplam_duvar_saati_sn": 7.7e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -350,8 +350,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 7.8e-05,
-    "toplam_duvar_saati_sn": 7.8e-05,
+    "cikarim_suresi_sn": 7.7e-05,
+    "toplam_duvar_saati_sn": 7.7e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -384,8 +384,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 12,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 2.8e-05,
-    "toplam_duvar_saati_sn": 2.8e-05,
+    "cikarim_suresi_sn": 2.7e-05,
+    "toplam_duvar_saati_sn": 2.7e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -405,8 +405,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.5e-05,
-    "toplam_duvar_saati_sn": 8.5e-05,
+    "cikarim_suresi_sn": 7.8e-05,
+    "toplam_duvar_saati_sn": 7.8e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -441,8 +441,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 14,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 3.1e-05,
-    "toplam_duvar_saati_sn": 3.1e-05,
+    "cikarim_suresi_sn": 2.9e-05,
+    "toplam_duvar_saati_sn": 2.9e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -471,8 +471,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 8,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 2e-05,
-    "toplam_duvar_saati_sn": 2e-05,
+    "cikarim_suresi_sn": 1.9e-05,
+    "toplam_duvar_saati_sn": 1.9e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -519,8 +519,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 26,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 5.3e-05,
-    "toplam_duvar_saati_sn": 5.3e-05,
+    "cikarim_suresi_sn": 5e-05,
+    "toplam_duvar_saati_sn": 5e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -540,8 +540,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000164,
-    "toplam_duvar_saati_sn": 0.000164,
+    "cikarim_suresi_sn": 0.000154,
+    "toplam_duvar_saati_sn": 0.000154,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -561,8 +561,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.00014,
-    "toplam_duvar_saati_sn": 0.00014,
+    "cikarim_suresi_sn": 0.000142,
+    "toplam_duvar_saati_sn": 0.000142,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -582,8 +582,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.00014,
-    "toplam_duvar_saati_sn": 0.00014,
+    "cikarim_suresi_sn": 0.000144,
+    "toplam_duvar_saati_sn": 0.000144,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -603,8 +603,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000141,
-    "toplam_duvar_saati_sn": 0.000141,
+    "cikarim_suresi_sn": 0.000139,
+    "toplam_duvar_saati_sn": 0.000139,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -624,8 +624,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000136,
-    "toplam_duvar_saati_sn": 0.000136,
+    "cikarim_suresi_sn": 0.000134,
+    "toplam_duvar_saati_sn": 0.000134,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -645,8 +645,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000145,
-    "toplam_duvar_saati_sn": 0.000145,
+    "cikarim_suresi_sn": 0.00025,
+    "toplam_duvar_saati_sn": 0.00025,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -666,8 +666,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000136,
-    "toplam_duvar_saati_sn": 0.000136,
+    "cikarim_suresi_sn": 0.000146,
+    "toplam_duvar_saati_sn": 0.000146,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -687,8 +687,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000137,
-    "toplam_duvar_saati_sn": 0.000137,
+    "cikarim_suresi_sn": 0.000139,
+    "toplam_duvar_saati_sn": 0.000139,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -708,8 +708,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000135,
-    "toplam_duvar_saati_sn": 0.000135,
+    "cikarim_suresi_sn": 0.000152,
+    "toplam_duvar_saati_sn": 0.000152,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -729,8 +729,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000139,
-    "toplam_duvar_saati_sn": 0.000139,
+    "cikarim_suresi_sn": 0.000142,
+    "toplam_duvar_saati_sn": 0.000142,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -750,8 +750,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.00014,
-    "toplam_duvar_saati_sn": 0.00014,
+    "cikarim_suresi_sn": 0.000133,
+    "toplam_duvar_saati_sn": 0.000133,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -771,8 +771,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000133,
-    "toplam_duvar_saati_sn": 0.000133,
+    "cikarim_suresi_sn": 0.000127,
+    "toplam_duvar_saati_sn": 0.000127,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -792,8 +792,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000131,
-    "toplam_duvar_saati_sn": 0.000131,
+    "cikarim_suresi_sn": 0.000125,
+    "toplam_duvar_saati_sn": 0.000125,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -813,8 +813,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000129,
-    "toplam_duvar_saati_sn": 0.000129,
+    "cikarim_suresi_sn": 0.000125,
+    "toplam_duvar_saati_sn": 0.000125,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -834,8 +834,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000125,
-    "toplam_duvar_saati_sn": 0.000125,
+    "cikarim_suresi_sn": 0.000128,
+    "toplam_duvar_saati_sn": 0.000128,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -855,8 +855,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000129,
-    "toplam_duvar_saati_sn": 0.000129,
+    "cikarim_suresi_sn": 0.000125,
+    "toplam_duvar_saati_sn": 0.000125,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -876,8 +876,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000125,
-    "toplam_duvar_saati_sn": 0.000125,
+    "cikarim_suresi_sn": 0.00012,
+    "toplam_duvar_saati_sn": 0.00012,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -897,8 +897,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000124,
-    "toplam_duvar_saati_sn": 0.000124,
+    "cikarim_suresi_sn": 0.000119,
+    "toplam_duvar_saati_sn": 0.000119,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -918,8 +918,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000164,
-    "toplam_duvar_saati_sn": 0.000164,
+    "cikarim_suresi_sn": 0.000143,
+    "toplam_duvar_saati_sn": 0.000143,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -939,8 +939,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000146,
-    "toplam_duvar_saati_sn": 0.000146,
+    "cikarim_suresi_sn": 0.000123,
+    "toplam_duvar_saati_sn": 0.000123,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -960,8 +960,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.0001,
-    "toplam_duvar_saati_sn": 0.0001,
+    "cikarim_suresi_sn": 9.4e-05,
+    "toplam_duvar_saati_sn": 9.4e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1014,8 +1014,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 32,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 7.9e-05,
-    "toplam_duvar_saati_sn": 7.9e-05,
+    "cikarim_suresi_sn": 7.5e-05,
+    "toplam_duvar_saati_sn": 7.5e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -1035,8 +1035,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 9.3e-05,
-    "toplam_duvar_saati_sn": 9.3e-05,
+    "cikarim_suresi_sn": 8.8e-05,
+    "toplam_duvar_saati_sn": 8.8e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1095,8 +1095,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 38,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.6e-05,
-    "toplam_duvar_saati_sn": 8.6e-05,
+    "cikarim_suresi_sn": 8.3e-05,
+    "toplam_duvar_saati_sn": 8.3e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -1116,8 +1116,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.9e-05,
-    "toplam_duvar_saati_sn": 8.9e-05,
+    "cikarim_suresi_sn": 8.7e-05,
+    "toplam_duvar_saati_sn": 8.7e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1137,8 +1137,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000103,
-    "toplam_duvar_saati_sn": 0.000103,
+    "cikarim_suresi_sn": 8.9e-05,
+    "toplam_duvar_saati_sn": 8.9e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1158,8 +1158,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 9.1e-05,
-    "toplam_duvar_saati_sn": 9.1e-05,
+    "cikarim_suresi_sn": 8.5e-05,
+    "toplam_duvar_saati_sn": 8.5e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1179,8 +1179,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.9e-05,
-    "toplam_duvar_saati_sn": 8.9e-05,
+    "cikarim_suresi_sn": 8.5e-05,
+    "toplam_duvar_saati_sn": 8.5e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1200,8 +1200,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.8e-05,
-    "toplam_duvar_saati_sn": 8.8e-05,
+    "cikarim_suresi_sn": 8.6e-05,
+    "toplam_duvar_saati_sn": 8.6e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1221,8 +1221,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.7e-05,
-    "toplam_duvar_saati_sn": 8.7e-05,
+    "cikarim_suresi_sn": 8.4e-05,
+    "toplam_duvar_saati_sn": 8.4e-05,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1242,8 +1242,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000141,
-    "toplam_duvar_saati_sn": 0.000141,
+    "cikarim_suresi_sn": 0.000133,
+    "toplam_duvar_saati_sn": 0.000133,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1263,8 +1263,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000133,
-    "toplam_duvar_saati_sn": 0.000133,
+    "cikarim_suresi_sn": 0.000127,
+    "toplam_duvar_saati_sn": 0.000127,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1284,8 +1284,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.00013,
-    "toplam_duvar_saati_sn": 0.00013,
+    "cikarim_suresi_sn": 0.000125,
+    "toplam_duvar_saati_sn": 0.000125,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1305,8 +1305,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000157,
-    "toplam_duvar_saati_sn": 0.000157,
+    "cikarim_suresi_sn": 0.000128,
+    "toplam_duvar_saati_sn": 0.000128,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1326,8 +1326,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000127,
-    "toplam_duvar_saati_sn": 0.000127,
+    "cikarim_suresi_sn": 0.000124,
+    "toplam_duvar_saati_sn": 0.000124,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1347,8 +1347,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000131,
-    "toplam_duvar_saati_sn": 0.000131,
+    "cikarim_suresi_sn": 0.000126,
+    "toplam_duvar_saati_sn": 0.000126,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1368,8 +1368,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000126,
-    "toplam_duvar_saati_sn": 0.000126,
+    "cikarim_suresi_sn": 0.00013,
+    "toplam_duvar_saati_sn": 0.00013,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1389,8 +1389,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.00013,
-    "toplam_duvar_saati_sn": 0.00013,
+    "cikarim_suresi_sn": 0.000121,
+    "toplam_duvar_saati_sn": 0.000121,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1410,8 +1410,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000131,
-    "toplam_duvar_saati_sn": 0.000131,
+    "cikarim_suresi_sn": 0.00013,
+    "toplam_duvar_saati_sn": 0.00013,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1431,8 +1431,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000127,
-    "toplam_duvar_saati_sn": 0.000127,
+    "cikarim_suresi_sn": 0.000125,
+    "toplam_duvar_saati_sn": 0.000125,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1452,8 +1452,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000192,
-    "toplam_duvar_saati_sn": 0.000192,
+    "cikarim_suresi_sn": 0.000292,
+    "toplam_duvar_saati_sn": 0.000292,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1473,8 +1473,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000184,
-    "toplam_duvar_saati_sn": 0.000184,
+    "cikarim_suresi_sn": 0.000259,
+    "toplam_duvar_saati_sn": 0.000259,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1494,8 +1494,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000184,
-    "toplam_duvar_saati_sn": 0.000184,
+    "cikarim_suresi_sn": 0.000208,
+    "toplam_duvar_saati_sn": 0.000208,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1515,8 +1515,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000209,
-    "toplam_duvar_saati_sn": 0.000209,
+    "cikarim_suresi_sn": 0.000223,
+    "toplam_duvar_saati_sn": 0.000223,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1536,8 +1536,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000185,
-    "toplam_duvar_saati_sn": 0.000185,
+    "cikarim_suresi_sn": 0.000197,
+    "toplam_duvar_saati_sn": 0.000197,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1557,8 +1557,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000184,
-    "toplam_duvar_saati_sn": 0.000184,
+    "cikarim_suresi_sn": 0.000179,
+    "toplam_duvar_saati_sn": 0.000179,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1578,8 +1578,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000176,
-    "toplam_duvar_saati_sn": 0.000176,
+    "cikarim_suresi_sn": 0.000174,
+    "toplam_duvar_saati_sn": 0.000174,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1599,8 +1599,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000177,
-    "toplam_duvar_saati_sn": 0.000177,
+    "cikarim_suresi_sn": 0.000171,
+    "toplam_duvar_saati_sn": 0.000171,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1620,8 +1620,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000184,
-    "toplam_duvar_saati_sn": 0.000184,
+    "cikarim_suresi_sn": 0.000173,
+    "toplam_duvar_saati_sn": 0.000173,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   },
   {
@@ -1641,8 +1641,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 40,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000178,
-    "toplam_duvar_saati_sn": 0.000178,
+    "cikarim_suresi_sn": 0.00017,
+    "toplam_duvar_saati_sn": 0.00017,
     "basarisizlik_nedeni": "Rastgele yuruyus sirasinda hedefe ulasilamadi"
   }
 ]

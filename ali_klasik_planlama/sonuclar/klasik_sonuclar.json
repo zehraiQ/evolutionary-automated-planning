@@ -23,8 +23,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 14,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000103,
-    "toplam_duvar_saati_sn": 0.000103,
+    "cikarim_suresi_sn": 8.5e-05,
+    "toplam_duvar_saati_sn": 8.5e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -49,8 +49,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 8,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 4.9e-05,
-    "toplam_duvar_saati_sn": 4.9e-05,
+    "cikarim_suresi_sn": 4.1e-05,
+    "toplam_duvar_saati_sn": 4.1e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -79,8 +79,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 33,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000224,
-    "toplam_duvar_saati_sn": 0.000224,
+    "cikarim_suresi_sn": 0.00022,
+    "toplam_duvar_saati_sn": 0.00022,
     "basarisizlik_nedeni": null
   },
   {
@@ -113,8 +113,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 99,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000715,
-    "toplam_duvar_saati_sn": 0.000715,
+    "cikarim_suresi_sn": 0.00055,
+    "toplam_duvar_saati_sn": 0.00055,
     "basarisizlik_nedeni": null
   },
   {
@@ -143,8 +143,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 19,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 8.9e-05,
-    "toplam_duvar_saati_sn": 8.9e-05,
+    "cikarim_suresi_sn": 8.2e-05,
+    "toplam_duvar_saati_sn": 8.2e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -177,8 +177,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 99,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000571,
-    "toplam_duvar_saati_sn": 0.000571,
+    "cikarim_suresi_sn": 0.000666,
+    "toplam_duvar_saati_sn": 0.000666,
     "basarisizlik_nedeni": null
   },
   {
@@ -217,8 +217,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 1098,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.008558,
-    "toplam_duvar_saati_sn": 0.008558,
+    "cikarim_suresi_sn": 0.007997,
+    "toplam_duvar_saati_sn": 0.007997,
     "basarisizlik_nedeni": null
   }
 ]

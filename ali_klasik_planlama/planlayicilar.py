@@ -178,6 +178,7 @@ class RastgelePlanlayici:
         mevcut_durum = self.motor.baslangic_durumu
         secilen_eylemler: List[str] = []
         toplam_maliyet = 0.0
+        gecersiz_eylem_sayisi = 0
 
         for _ in range(self.maks_adim):
             if self.motor.hedefe_ulasildi_mi(mevcut_durum):
@@ -186,12 +187,17 @@ class RastgelePlanlayici:
             if not gecerli_eylemler:
                 break
             eylem = uretici.choice(gecerli_eylemler)
-            mevcut_durum, maliyet = self.motor.uygula(mevcut_durum, eylem)
+            yeni_durum, basarili, maliyet = self.motor.motor.uygula(mevcut_durum, eylem)
+            if not basarili:
+                gecersiz_eylem_sayisi += 1
+                break
+            mevcut_durum = yeni_durum
             secilen_eylemler.append(eylem)
             toplam_maliyet += maliyet
 
         ulasildi = self.motor.hedefe_ulasildi_mi(mevcut_durum)
         sure = round(time.perf_counter() - baslangic_zamani, 6)
+        plan_gecerli_mi = gecersiz_eylem_sayisi == 0
 
         return {
             "problem_id": self.motor.problem_id,
@@ -202,12 +208,12 @@ class RastgelePlanlayici:
             "onarim_modu": "yok",
             "calistirma_no": calistirma_no,
             "tohum_seed": tohum_seed,
-            "plan_gecerli_mi": ulasildi,
+            "plan_gecerli_mi": plan_gecerli_mi,
             "hedefe_ulasildi_mi": ulasildi,
             "plan_adimlari": secilen_eylemler if ulasildi else [],
             "plan_uzunlugu": len(secilen_eylemler) if ulasildi else 0,
             "toplam_maliyet": round(toplam_maliyet, 2),
-            "gecersiz_eylem_sayisi": 0,
+            "gecersiz_eylem_sayisi": gecersiz_eylem_sayisi,
             "arama_emegi": len(secilen_eylemler),
             "egitim_suresi_sn": 0.0,
             "cikarim_suresi_sn": sure,

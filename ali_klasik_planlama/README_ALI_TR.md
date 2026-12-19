@@ -48,7 +48,17 @@ sahip zor problem biçimindedir.
 - `deneyleri_calistir.py`: Tüm problemler üzerinde deneyleri çalıştıran ana betik.
 - `sonuclar/klasik_sonuclar.json`: Klasik planlayıcının gerçek sonuçları.
 - `sonuclar/rastgele_sonuclar.json`: 1-10 arasındaki on bağımsız tohumu içeren sonuçlar.
+- `sonuclar/sembolik_dogrulama_sonuclari.json`: Bloklar dünyasında reddedilen hareketlerin gerçek doğrulaması.
 - `zor_testler.json`: Üç zor depo problemi için BFS ve A* karşılaştırması.
+
+## Gerçek Sonuç Özeti
+
+| Problem | Klasik sonuç | Rastgele 10 seed başarılı çalışma |
+|---|---:|---:|
+| bloklar_01_kolay | Başarılı, 6 adım, maliyet 6 | 0/10 |
+| depo_01_kolay | Başarılı, 4 adım, maliyet 5 | 6/10 |
+| bloklar_02_orta | Başarılı, 8 adım, maliyet 8 | 0/10 |
+| depo_02_zor | Başarılı, 12 adım, maliyet 14 | 0/10 |
 
 ## Hızlı Çalıştırma
 

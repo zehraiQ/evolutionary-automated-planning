@@ -20,10 +20,10 @@ _NESIL_SAYISI = 100
 
 
 def tum_problemleri_yukle() -> List[Path]:
-    """Egitim ve test dizinlerindeki tum JSON problemlerini listeler."""
+    """Egitim, test ve zor_testler dizinlerindeki tum JSON problemlerini listeler."""
     dosyalar = sorted(
         dosya
-        for veri_turu in ("egitim", "test")
+        for veri_turu in ("egitim", "test", "zor_testler")
         for dosya in (_ORTAK_VERILER_DIZINI / veri_turu).glob("*.json")
     )
     if not dosyalar:

@@ -7,11 +7,9 @@
 dosyalarından yüklenir. Durum geçişleri, eylem önkoşulları ve hedef doğrulaması
 için [`strips_motoru.py`](../ortak_veriler/strips_motoru.py) kullanılır.
 
-Çalıştırma kapsamı, mevcut `egitim/` ve `test/` dizinlerindeki tüm problem
-dosyalarıdır. Bu veri kümesinde eğitimde iki kolay problem; testte ise orta
-zorluktaki `bloklar_02_orta` ve zor `depo_02_zor` bulunur. Zorluk seviyesi,
-dosyanın `zorluk_seviyesi` alanından okunur. Ayrı bir `zor_testler/` dizini
-bulunmadığından zor problem `test/depo_02_zor.json` üzerinden değerlendirilir.
+Çalıştırma kapsamı `egitim/`, `test/` ve `zor_testler/` dizinlerindeki tüm
+problem dosyalarını içerir. Zorluk seviyesi dosyanın `zorluk_seviyesi`
+alanından okunur.
 
 ## 2. Kromozom gösterimi
 
@@ -108,11 +106,10 @@ ile uyumludur.
 ## 6. Gerçek deney sonucu
 
 Sonuçlar [`sonuclar/hibrit_dizi_ga_sonuclar.json`](sonuclar/hibrit_dizi_ga_sonuclar.json)
-dosyasında tutulur. Dört problem için toplam 40 çalıştırma ve 161.600 uygunluk
-değerlendirmesi kaydedilmiştir. Tüm dönen planlar eylem bakımından yasaldır;
-17 çalıştırma hedefe ulaşmıştır. `depo_02_zor` problemi 10 tohumun hiçbirinde
-çözülememiştir. Bu başarısızlıklar `basarisizlik_nedeni` alanında Türkçe olarak
-belirtilmiştir.
+dosyasında tutulur. Eğitim, test ve zor_testler kümelerindeki yedi problem için
+on ayrı tohumla toplam 70 çalıştırma kaydedilir. Tüm dönen planlar motorla
+yeniden doğrulanmalıdır. En iyi planlarda hedefe ulaşamama durumları
+`basarisizlik_nedeni` alanında Türkçe olarak belirtilir.
 
 ## 7. Çalıştırma
 

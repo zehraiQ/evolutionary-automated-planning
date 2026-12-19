@@ -78,6 +78,32 @@ def deneyleri_yurut() -> None:
     sonuclari_json_kaydet(klasik_sonuclar, sonuclar_dizini / "klasik_sonuclar.json")
     sonuclari_json_kaydet(rastgele_sonuclar, sonuclar_dizini / "rastgele_sonuclar.json")
     sonuclari_json_kaydet(zor_test_raporu, KLASOR_DIZINI / "zor_testler.json")
+    sembolik_dogrulama: List[Dict[str, Any]] = []
+    for dosya_yolu in [
+        KLASOR_DIZINI.parent / "ortak_veriler" / "egitim" / "bloklar_01_kolay.json",
+        KLASOR_DIZINI.parent / "ortak_veriler" / "test" / "bloklar_02_orta.json",
+    ]:
+        motor = SembolikMotor(dosya_yolu)
+        gecersiz_eylem = next(
+            eylem
+            for eylem in motor.motor.problem.gecerli_eylem_havuzu
+            if not motor.gecerli_mi(motor.baslangic_durumu, eylem)
+        )
+        _, gecersiz_basarili, gecersiz_maliyet = motor.motor.uygula(
+            motor.baslangic_durumu, gecersiz_eylem
+        )
+        sembolik_dogrulama.append(
+            {
+                "problem_id": motor.problem_id,
+                "gecersiz_eylem": gecersiz_eylem,
+                "gecersiz_eylem_reddedildi_mi": not gecersiz_basarili,
+                "gecersiz_eylem_maliyeti": gecersiz_maliyet,
+            }
+        )
+    sonuclari_json_kaydet(
+        sembolik_dogrulama,
+        sonuclar_dizini / "sembolik_dogrulama_sonuclari.json",
+    )
 
     print("\nTum deneyler tamamlandi ve JSON raporlari kaydedildi:")
     print(f"- {sonuclar_dizini / 'klasik_sonuclar.json'}")

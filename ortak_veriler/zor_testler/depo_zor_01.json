@@ -1,7 +1,7 @@
 {
   "problem_id": "depo_zor_01",
   "alan_adi": "DepoRobotu",
-  "zorluk_seviyesi": "orta",
+  "zorluk_seviyesi": "kolay",
   "veri_seti_turu": "test",
   "nesneler": [
     "R1",

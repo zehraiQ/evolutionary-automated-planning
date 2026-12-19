@@ -112,7 +112,7 @@ class ProblemUretici:
         }
         return [
             self._problem(
-                "depo_zor_01", "orta", list(depo1),
+                "depo_zor_01", "kolay", list(depo1),
                 depo1, {"Paket1": "YuklemeAlani"}, {"Paket1": "RafA"},
                 "SarjIstasyonu",
             ),

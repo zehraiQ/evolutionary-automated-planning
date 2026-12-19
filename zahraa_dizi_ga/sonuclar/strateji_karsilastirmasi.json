@@ -1,0 +1,187 @@
+{
+  "deney_ayarlari": {
+    "problem_sayisi": 4,
+    "gecersiz_plan_ornegi_problem_basina": 20,
+    "tohum_seed_baz": 2300,
+    "toplam_gecersiz_girdi": 80,
+    "simulasyon": "ortak StripsMotoru.plani_simule_et(hedefte_dur=False)"
+  },
+  "genel_ozet": [
+    {
+      "strateji": "Reddetme",
+      "gecersiz_girdi_sayisi": 80,
+      "gecerli_cikti_sayisi": 0,
+      "reddedilen_sayi": 80,
+      "gecersizden_gecerliye_donusum_sayisi": 0,
+      "gecerli_cikti_orani_yuzde": 0.0,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 0.0,
+      "reddetme_orani_yuzde": 100.0
+    },
+    {
+      "strateji": "Onarma",
+      "gecersiz_girdi_sayisi": 80,
+      "gecerli_cikti_sayisi": 80,
+      "reddedilen_sayi": 0,
+      "gecersizden_gecerliye_donusum_sayisi": 80,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "strateji": "SadeceGecerliUretim",
+      "gecersiz_girdi_sayisi": 80,
+      "gecerli_cikti_sayisi": 80,
+      "reddedilen_sayi": 0,
+      "gecersizden_gecerliye_donusum_sayisi": 80,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddetme_orani_yuzde": 0.0
+    }
+  ],
+  "problem_bazli_sonuclar": [
+    {
+      "problem_id": "bloklar_01_kolay",
+      "veri_seti_turu": "egitim",
+      "strateji": "Reddetme",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 0,
+      "gecerli_cikti_orani_yuzde": 0.0,
+      "gecersizden_gecerliye_donusum_sayisi": 0,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 0.0,
+      "reddedilen_sayi": 20,
+      "reddetme_orani_yuzde": 100.0
+    },
+    {
+      "problem_id": "bloklar_01_kolay",
+      "veri_seti_turu": "egitim",
+      "strateji": "Onarma",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "problem_id": "bloklar_01_kolay",
+      "veri_seti_turu": "egitim",
+      "strateji": "SadeceGecerliUretim",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "problem_id": "depo_01_kolay",
+      "veri_seti_turu": "egitim",
+      "strateji": "Reddetme",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 0,
+      "gecerli_cikti_orani_yuzde": 0.0,
+      "gecersizden_gecerliye_donusum_sayisi": 0,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 0.0,
+      "reddedilen_sayi": 20,
+      "reddetme_orani_yuzde": 100.0
+    },
+    {
+      "problem_id": "depo_01_kolay",
+      "veri_seti_turu": "egitim",
+      "strateji": "Onarma",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "problem_id": "depo_01_kolay",
+      "veri_seti_turu": "egitim",
+      "strateji": "SadeceGecerliUretim",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "problem_id": "bloklar_02_orta",
+      "veri_seti_turu": "test",
+      "strateji": "Reddetme",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 0,
+      "gecerli_cikti_orani_yuzde": 0.0,
+      "gecersizden_gecerliye_donusum_sayisi": 0,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 0.0,
+      "reddedilen_sayi": 20,
+      "reddetme_orani_yuzde": 100.0
+    },
+    {
+      "problem_id": "bloklar_02_orta",
+      "veri_seti_turu": "test",
+      "strateji": "Onarma",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "problem_id": "bloklar_02_orta",
+      "veri_seti_turu": "test",
+      "strateji": "SadeceGecerliUretim",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "problem_id": "depo_02_zor",
+      "veri_seti_turu": "test",
+      "strateji": "Reddetme",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 0,
+      "gecerli_cikti_orani_yuzde": 0.0,
+      "gecersizden_gecerliye_donusum_sayisi": 0,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 0.0,
+      "reddedilen_sayi": 20,
+      "reddetme_orani_yuzde": 100.0
+    },
+    {
+      "problem_id": "depo_02_zor",
+      "veri_seti_turu": "test",
+      "strateji": "Onarma",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    },
+    {
+      "problem_id": "depo_02_zor",
+      "veri_seti_turu": "test",
+      "strateji": "SadeceGecerliUretim",
+      "gecersiz_girdi_sayisi": 20,
+      "gecerli_cikti_sayisi": 20,
+      "gecerli_cikti_orani_yuzde": 100.0,
+      "gecersizden_gecerliye_donusum_sayisi": 20,
+      "gecersizden_gecerliye_donusum_orani_yuzde": 100.0,
+      "reddedilen_sayi": 0,
+      "reddetme_orani_yuzde": 0.0
+    }
+  ]
+}

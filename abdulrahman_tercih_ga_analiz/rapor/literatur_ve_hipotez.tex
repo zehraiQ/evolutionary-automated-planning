@@ -1,0 +1,66 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[turkish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\title{Literatür Taraması, Araştırma Boşluğu ve Ölçülebilir Hipotezler}
+\author{Abdulrahman --- Tercih Tabanlı Genetik Algoritma ve İstatistiksel Analiz Modülü}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Literatür Taraması}
+\label{sec:literatur_taramasi}
+
+Otomatik planlama (automated planning), yapay zekânın temel araştırma alanlarından biri olup, belirli bir başlangıç durumundan hedef duruma ulaşmayı sağlayan geçerli bir eylem dizisinin bulunmasını amaçlar. Literatürdeki çalışmalar temel olarak \textbf{klasik sembolik planlama} ve \textbf{evrimsel/hibrit planlama} olmak üzere iki ana eksende ele alınmaktadır.
+
+\subsection{Klasik Otomatik Planlama (STRIPS ve Sezgisel Arama)}
+
+Klasik planlamanın kuramsal çerçevesi, Russell ve Norvig'in \textit{Artificial Intelligence: A Modern Approach (AIMA)} adlı temel eserinde durum uzayı araması (state-space search), eylem şemaları ve geri izlemeli planlama (backward search) başlıkları altında sistematik biçimde sunulmaktadır \cite{russell2020aima}. Uygulama düzeyinde ise Fikes ve Nilsson tarafından geliştirilen STRIPS (\textit{Stanford Research Institute Problem Solver}) temsili, her eylemi önkoşullar (\textit{preconditions}), ekleme listesi (\textit{add list}) ve silme listesi (\textit{delete list}) üzerinden tanımlamaktadır \cite{fikes1971strips}. Bu yapı, projemizdeki ortak doğrulama motorunun (\texttt{ortak\_veriler/strips\_motoru.py}) ve klasik planlayıcının (\texttt{ali\_klasik\_planlama}) temelini oluşturmaktadır.
+
+Durum uzayı patlamasını (state-space explosion) hafifletmek amacıyla geliştirilen modern klasik planlayıcılar güçlü sezgisel (heuristic) yöntemlere dayanmaktadır. Hoffmann ve Nebel'in FF (\textit{Fast-Forward}) sistemi, silme etkilerini gevşeterek oluşturduğu planlama grafiği sayesinde arama sürecini önemli ölçüde hızlandırmaktadır \cite{hoffmann2001ff}. Benzer şekilde Helmert'in \textit{Fast Downward} sistemi, STRIPS problemlerini çok değerli değişkenlere (SAS+) dönüştürerek ve nedensel grafiklerden yararlanarak yüksek performans sergilemektedir \cite{helmert2006fastdownward}. Bununla birlikte, bu deterministik ve katı sembolik yöntemler, problem boyutu büyüdüğünde veya kısıtlar karmaşıklaştığında bellek/zaman maliyetindeki artış ve yerel optimalara (local optima) takılma riski taşımaktadır.
+
+\subsection{Evrimsel ve Hibrit Genetik Algoritma Tabanlı Planlama}
+
+Evrimsel hesaplama yöntemleri, Holland tarafından temelleri atılan genetik algoritmalar (GA) aracılığıyla geniş ve doğrusal olmayan arama uzaylarında küresel (global) keşif imkânı sunmaktadır \cite{holland1992adaptation}. Goldberg, kısıtlı optimizasyon problemlerinde yalnızca ceza fonksiyonlarının değil, kromozom kodlama biçiminin (\textit{representation}) arama başarısı üzerindeki belirleyici etkisini vurgulamaktadır \cite{goldberg1989genetic}. Bu durum, eylem dizilerini doğrudan ve kısıtsız olarak kodlayan yaklaşımların (\textit{KisitsizDiziGA}) neden sıklıkla önkoşul ihlali ve geçersiz plan ürettiğini açıklamaktadır.
+
+Evrimsel arama ile sembolik planlamayı bütünleştiren hibrit yaklaşımlar bu soruna çözüm üretmeyi hedeflemiştir. Westerberg ve Levine'in \textit{GenPlan} çalışması, genetik programlama ile plan yürütücüyü birleştirerek geçerli planların evrimsel olarak üretilebileceğini göstermiştir \cite{westerberg2001genplan}. Aler, Borrajo ve Isasi ise doğrudan eylem dizisi aramak yerine, sembolik planlayıcıyı yönlendiren kontrol bilgisinin (\textit{control knowledge / action preferences}) evrimsel olarak öğrenilmesinin arama uzayını daralttığını ve plan geçerliliğini koruduğunu ortaya koymuştur \cite{aler2002gpcontrol}. Bu bulgu, projemizdeki eylem tercih kromozomu (\texttt{eylem\_tercih\_kromozomu.py}) ve tercih tabanlı GA mimarisinin (\texttt{tercih\_tabanli\_ga.py}) doğrudan literatür dayanağını oluşturmaktadır.
+
+\section{Araştırma Boşluğu (Research Gap)}
+\label{sec:arastirma_boslugu}
+
+İncelenen 8 temel çalışma ışığında, klasik sembolik planlama ile evrimsel planlama arasında belirgin bir ödünleşim (trade-off) ve araştırma boşluğu bulunmaktadır:
+
+\begin{itemize}
+    \item \textbf{Klasik sembolik planlayıcılar} (STRIPS, FF, Fast Downward) plan geçerliliğini garanti etmekle birlikte, zorlayıcı ve geniş problemlerde durum uzayı patlamasına karşı duyarlıdır.
+    \item \textbf{Kısıtsız evrimsel planlayıcılar} esnek bir küresel keşif sunmasına rağmen, STRIPS önkoşullarını rastgele ihlal ettikleri için yüksek oranda geçersiz plan üretmekte ve değerlendirme bütçesini verimsiz kullanmaktadır.
+    \item \textbf{Hibrit ve tercih tabanlı yaklaşımların nicel değerlendirme ihtiyacı:} Katı sembolik doğrulama motoru (\texttt{strips\_motoru.py}) ile esnek evrimsel yönlendirmeyi birleştiren modellerin; klasik, kısıtsız GA ve hibrit dizi GA yaklaşımlarıyla aynı problem kümesi üzerinde, çoklu rastgele tohum (seed) deneyleri ve istatistiksel güven aralıkları (\%95 Güven Aralığı) kullanılarak karşılaştırılmasına yönelik sistematik bir deneysel çerçeve literatürdeki önemli bir boşluğu doldurmaktadır.
+\end{itemize}
+
+\section{Ölçülebilir Araştırma Hipotezleri}
+\label{sec:hipotezler}
+
+Belirlenen araştırma boşluğu doğrultusunda, projemiz kapsamında \texttt{IstatistikAnaliz.py} modülü ile nicel olarak test edilecek ölçülebilir hipotezler aşağıdaki gibi tanımlanmıştır:
+
+\subsection{Ana Hipotez}
+\textbf{$H_1$ (Alternatif Hipotez):} Aynı STRIPS doğrulama motoru ve ortak test kümesi (\texttt{egitim}, \texttt{test}, \texttt{zor\_testler}) üzerinde çalıştırıldığında, \textbf{eylem tercihi tabanlı evrimsel planlayıcı} (\textit{TercihTabanliGA}) ve \textbf{hibrit GA planlayıcısı} (\textit{HibritDiziGA}), kısıtsız dizi tabanlı genetik algoritmaya (\textit{KisitsizDiziGA}) kıyasla hedefe ulaşma \textbf{başarı oranında (\%)} istatistiksel olarak anlamlı bir artış sağlayacaktır.
+
+\textbf{$H_0$ (Sıfır Hipotezi):} Tercih tabanlı/hibrit GA yaklaşımları ile kısıtsız dizi tabanlı GA yaklaşımı arasında hedefe ulaşma başarı oranı açısından istatistiksel olarak anlamlı bir fark yoktur.
+
+\subsection{Alt Hipotezler ve Ölçüm Kriterleri}
+\begin{itemize}
+    \item \textbf{$H_{1a}$ (Plan Geçerliliği ve Kalitesi):} Tercih tabanlı kodlama, her adımda yalnızca uygulanabilir eylemleri önceliklendirdiğinden, geçerli plan üretim oranını artıracak ve ortalama \textbf{plan uzunluğu} (\textit{Ortalama $\pm$ Std. Sapma}) açısından kısıtsız GA'ya göre daha kararlı sonuçlar üretecektir.
+    \item \textbf{$H_{1b}$ (Zorlayıcı Problemlerde Ölçeklenebilirlik):} Problem karmaşıklığının arttığı \texttt{zor\_testler} kümesinde, evrimsel yönlendirme kullanan hibrit/tercih tabanlı modeller, sabit arama stratejilerine kıyasla \textbf{çalışma süresi (sn)} ve arama eforu bakımından daha dengeli bir \%95 güven aralığı sergileyecektir.
+    \item \textbf{$H_{1c}$ (İstatistiksel Doğrulama):} Tüm hipotezler, her problem için en az 10 bağımsız rastgele tohum (\textit{seed}) üzerinden hesaplanan \textbf{Ortalama}, \textbf{Standart Sapma} ve \textbf{\%95 Güven Aralığı} değerleri ile (\texttt{istatistik\_ozeti.csv} ve \texttt{istatistik\_ozeti.tex}) doğrulanacaktır.
+\end{itemize}
+
+\bibliographystyle{plain}
+\bibliography{kaynaklar}
+
+\end{document}

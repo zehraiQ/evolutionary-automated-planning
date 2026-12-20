@@ -1,0 +1,14 @@
+[
+  {
+    "problem_id": "bloklar_01_kolay",
+    "gecersiz_eylem": "USTTEN_AL(A, C)",
+    "gecersiz_eylem_reddedildi_mi": true,
+    "gecersiz_eylem_maliyeti": 0.0
+  },
+  {
+    "problem_id": "bloklar_02_orta",
+    "gecersiz_eylem": "USTTEN_AL(A, C)",
+    "gecersiz_eylem_reddedildi_mi": true,
+    "gecersiz_eylem_maliyeti": 0.0
+  }
+]

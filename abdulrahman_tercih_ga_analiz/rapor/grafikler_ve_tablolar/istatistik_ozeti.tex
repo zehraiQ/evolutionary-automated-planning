@@ -1,0 +1,49 @@
+% Otomatik uretilen LaTeX tablosu (IstatistikAnaliz.py)
+\begin{table}[htbp]
+\centering
+\caption{Planlayici Performans Ozeti (Ortalama $\pm$ Std. Sapma ve \%95 Guven Araligi)}
+\label{tab:planlayici_istatistik_ozeti}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\hline
+\textbf{Planlayici} & \textbf{Problem} & \textbf{Basari (\%)} & \textbf{Plan Uzunlugu (Ort. $\pm$ SS)} & \textbf{Sure (sn) (Ort. $\pm$ SS)} & \textbf{Sure \%95 GA} & \textbf{Arama Emegi} \\
+\hline
+HibritDiziGAPlanlayici & bloklar\_01\_kolay & 10.0\% & 6.00 $\pm$ 0.00 & 0.0758 $\pm$ 0.0548 & [0.0366, 0.1150] & 4040 \\
+HibritDiziGAPlanlayici & depo\_01\_kolay & 100.0\% & 4.00 $\pm$ 0.00 & 0.1573 $\pm$ 0.0298 & [0.1361, 0.1786] & 4040 \\
+HibritDiziGAPlanlayici & bloklar\_02\_orta & 60.0\% & 8.00 $\pm$ 0.00 & 0.1410 $\pm$ 0.0893 & [0.0771, 0.2049] & 4040 \\
+HibritDiziGAPlanlayici & depo\_02\_zor & 0.0\% & 0.00 $\pm$ 0.00 & 0.0424 $\pm$ 0.0013 & [0.0415, 0.0433] & 4040 \\
+HibritDiziGAPlanlayici & depo\_zor\_01 & 30.0\% & 8.00 $\pm$ 0.00 & 0.0621 $\pm$ 0.0374 & [0.0353, 0.0888] & 4040 \\
+HibritDiziGAPlanlayici & depo\_zor\_02 & 0.0\% & 0.00 $\pm$ 0.00 & 0.0428 $\pm$ 0.0012 & [0.0419, 0.0437] & 4040 \\
+HibritDiziGAPlanlayici & depo\_zor\_03 & 0.0\% & 0.00 $\pm$ 0.00 & 0.0488 $\pm$ 0.0063 & [0.0443, 0.0533] & 4040 \\
+KisitsizDiziGAPlanlayici & bloklar\_01\_kolay & 0.0\% & 0.00 $\pm$ 0.00 & 0.0171 $\pm$ 0.0012 & [0.0162, 0.0179] & 4040 \\
+KisitsizDiziGAPlanlayici & depo\_01\_kolay & 10.0\% & 4.00 $\pm$ 0.00 & 0.0242 $\pm$ 0.0071 & [0.0191, 0.0293] & 4040 \\
+KisitsizDiziGAPlanlayici & bloklar\_02\_orta & 0.0\% & 0.00 $\pm$ 0.00 & 0.0300 $\pm$ 0.0053 & [0.0262, 0.0337] & 4040 \\
+KisitsizDiziGAPlanlayici & depo\_02\_zor & 0.0\% & 0.00 $\pm$ 0.00 & 0.0276 $\pm$ 0.0058 & [0.0234, 0.0318] & 4040 \\
+KisitsizDiziGAPlanlayici & depo\_zor\_01 & 0.0\% & 0.00 $\pm$ 0.00 & 0.0202 $\pm$ 0.0049 & [0.0167, 0.0237] & 4040 \\
+KisitsizDiziGAPlanlayici & depo\_zor\_02 & 0.0\% & 0.00 $\pm$ 0.00 & 0.0180 $\pm$ 0.0018 & [0.0167, 0.0193] & 4040 \\
+KisitsizDiziGAPlanlayici & depo\_zor\_03 & 0.0\% & 0.00 $\pm$ 0.00 & 0.0181 $\pm$ 0.0024 & [0.0163, 0.0198] & 4040 \\
+KlasikPlanlayici & bloklar\_01\_kolay & 100.0\% & 6.00 $\pm$ 0.00 & 0.0003 $\pm$ 0.0000 & [0.0003, 0.0003] & 14 \\
+KlasikPlanlayici & depo\_01\_kolay & 100.0\% & 4.00 $\pm$ 0.00 & 0.0001 $\pm$ 0.0000 & [0.0001, 0.0001] & 8 \\
+KlasikPlanlayici & bloklar\_02\_orta & 100.0\% & 8.00 $\pm$ 0.00 & 0.0004 $\pm$ 0.0000 & [0.0004, 0.0004] & 33 \\
+KlasikPlanlayici & depo\_02\_zor & 100.0\% & 12.00 $\pm$ 0.00 & 0.0009 $\pm$ 0.0000 & [0.0009, 0.0009] & 99 \\
+KlasikPlanlayici & depo\_zor\_01 & 100.0\% & 8.00 $\pm$ 0.00 & 0.0001 $\pm$ 0.0000 & [0.0001, 0.0001] & 19 \\
+KlasikPlanlayici & depo\_zor\_02 & 100.0\% & 12.00 $\pm$ 0.00 & 0.0009 $\pm$ 0.0000 & [0.0009, 0.0009] & 99 \\
+KlasikPlanlayici & depo\_zor\_03 & 100.0\% & 18.00 $\pm$ 0.00 & 0.0146 $\pm$ 0.0000 & [0.0146, 0.0146] & 1098 \\
+RastgelePlanlayici & bloklar\_01\_kolay & 0.0\% & 0.00 $\pm$ 0.00 & 0.0002 $\pm$ 0.0002 & [0.0001, 0.0004] & 40 \\
+RastgelePlanlayici & depo\_01\_kolay & 60.0\% & 16.33 $\pm$ 10.39 & 0.0001 $\pm$ 0.0000 & [0.0001, 0.0001] & 26 \\
+RastgelePlanlayici & bloklar\_02\_orta & 0.0\% & 0.00 $\pm$ 0.00 & 0.0002 $\pm$ 0.0000 & [0.0002, 0.0002] & 40 \\
+RastgelePlanlayici & depo\_02\_zor & 0.0\% & 0.00 $\pm$ 0.00 & 0.0002 $\pm$ 0.0000 & [0.0002, 0.0002] & 40 \\
+RastgelePlanlayici & depo\_zor\_01 & 20.0\% & 35.00 $\pm$ 4.24 & 0.0001 $\pm$ 0.0000 & [0.0001, 0.0002] & 39 \\
+RastgelePlanlayici & depo\_zor\_02 & 0.0\% & 0.00 $\pm$ 0.00 & 0.0002 $\pm$ 0.0000 & [0.0002, 0.0002] & 40 \\
+RastgelePlanlayici & depo\_zor\_03 & 0.0\% & 0.00 $\pm$ 0.00 & 0.0003 $\pm$ 0.0000 & [0.0003, 0.0003] & 40 \\
+TercihTabanliGAPlanlayici & bloklar\_01\_kolay & 100.0\% & 6.00 $\pm$ 0.00 & 0.3333 $\pm$ 0.0643 & [0.2873, 0.3793] & 3200 \\
+TercihTabanliGAPlanlayici & depo\_01\_kolay & 100.0\% & 4.00 $\pm$ 0.00 & 0.2328 $\pm$ 0.1223 & [0.1453, 0.3203] & 3200 \\
+TercihTabanliGAPlanlayici & bloklar\_02\_orta & 100.0\% & 8.00 $\pm$ 0.00 & 0.8691 $\pm$ 0.5268 & [0.4923, 1.2459] & 3200 \\
+TercihTabanliGAPlanlayici & depo\_02\_zor & 100.0\% & 12.00 $\pm$ 0.00 & 0.8314 $\pm$ 0.1954 & [0.6916, 0.9712] & 3200 \\
+TercihTabanliGAPlanlayici & depo\_zor\_01 & 100.0\% & 8.00 $\pm$ 0.00 & 0.4236 $\pm$ 0.0745 & [0.3703, 0.4769] & 3200 \\
+TercihTabanliGAPlanlayici & depo\_zor\_02 & 80.0\% & 12.00 $\pm$ 0.00 & 0.8790 $\pm$ 0.1209 & [0.7926, 0.9655] & 3200 \\
+TercihTabanliGAPlanlayici & depo\_zor\_03 & 40.0\% & 21.50 $\pm$ 1.91 & 1.3888 $\pm$ 0.1641 & [1.2714, 1.5061] & 3200 \\
+\hline
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,57 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[turkish]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\title{Değişken İzolasyonu Çalışması (Ablation Study) ve Zor Testler Analizi}
+\author{Abdulrahman --- Tercih Tabanlı Genetik Algoritma ve İstatistiksel Analiz Modülü}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Değişken İzolasyonu Çalışması (Ablation Study)}
+Birleştirilen deney verileri (\texttt{istatistik\_ozeti.tex}) kullanılarak her bir algoritmik bileşenin performansa katkısı nicel olarak ayrıştırılmıştır. Tablo~\ref{tab:ablation_summary}, yedi problem (\texttt{bloklar\_01\_kolay}, \texttt{depo\_01\_kolay}, \texttt{bloklar\_02\_orta}, \texttt{depo\_02\_zor}, \texttt{depo\_zor\_01}, \texttt{depo\_zor\_02}, \texttt{depo\_zor\_03}) üzerinden elde edilen ortalama değerleri ve temel çizgiye göre değişimleri özetlemektedir.
+
+\begin{table}[htbp]
+\centering
+\caption{Değişken İzolasyonu (Ablation Study) Özet Tablosu (7 Problem Ortalaması)}
+\label{tab:ablation_summary}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\hline
+\textbf{Planlayıcı} & \textbf{Ort. Başarı (\%)} & \textbf{SS (\%)} & \textbf{0\% Problem} & \textbf{100\% Problem} & \textbf{Ort. Süre (sn)} & \textbf{Arama Emeği} & \textbf{$\Delta$ Başarı (puan)} \\
+\hline
+RastgelePlanlayici & 11.43 & 22.68 & 5/7 & 0/7 & 0.0002 & 37.86 (26--40) & Temel çizgi \\
+KisitsizDiziGAPlanlayici & 1.43 & 3.78 & 6/7 & 0/7 & 0.0222 & 4040 & $-10.00$ (Rastgele'ye göre) \\
+HibritDiziGAPlanlayici & 28.57 & 38.48 & 3/7 & 1/7 & 0.0815 & 4040 & $+27.14$ (Kisitsiz'e göre) \\
+TercihTabanliGAPlanlayici & 88.57 & 22.68 & 0/7 & 5/7 & 0.7083 & 3200 & $+60.00$ (Hibrit'e göre) \\
+KlasikPlanlayici (Referans) & 100.00 & 0.00 & 0/7 & 7/7 & 0.0025 & 195.71 (8--1098) & $+11.43$ (Tercih'e göre) \\
+\hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{itemize}
+    \item \textbf{RastgelePlanlayici (Temel Çizgi):} Hedef yönlendirmesi ve önkoşul kontrolü içermediğinden yedi problemin beşinde \%0 başarıda kalmış, başarılı olduğu \texttt{depo\_01\_kolay} (\%60, ort. uzunluk $16.33 \pm 10.39$) ve \texttt{depo\_zor\_01} (\%20, ort. uzunluk $35.00 \pm 4.24$) problemlerinde ise optimal uzunluğun (sırasıyla 4 ve 8) çok üzerinde verimsiz planlar üretmiştir.
+    \item \textbf{KisitsizDiziGAPlanlayici:} Ortalama başarı oranı \%1.43'te kalarak rastgele planlayıcının da 10.00 puan gerisine düşmüştür. Kısıt mekanizması olmadan genetik operatörler yüksek oranda geçersiz eylem dizileri üretmiş ve 4040 arama emeği uygulanamaz çözümlerde tükenmiştir.
+    \item \textbf{HibritDiziGAPlanlayici:} Aynı arama emeğinde (4040) kısıt ve hibrit mekanizmanın eklenmesi ortalama başarıyı \%1.43'ten \%28.57'ye (+27.14 puan) çıkarmış ve çözüm bulunan problemlerde optimal plan uzunluğuna ulaşılmasını sağlamıştır. Ancak plan derinliği 12 ve üzerine çıktığında (\texttt{depo\_02\_zor}, \texttt{depo\_zor\_02}, \texttt{depo\_zor\_03}) başarı \%0'da kalmıştır.
+    \item \textbf{TercihTabanliGAPlanlayici:} Dizi temsili yerine tercih tabanlı temsile geçilmesiyle ortalama başarı \%88.57'ye yükselmiş (+60.00 puan Hibrit'e, +87.14 puan Kisitsiz'e göre), arama emeği \%20.79 azalarak 3200'e düşmüş ve yedi problemin hiçbirinde \%0 başarısızlık görülmemiştir. Buna karşılık ortalama çalışma süresi (0.7083 sn) HibritDiziGAPlanlayici'ya göre yaklaşık 8.70 kat daha yüksektir.
+\end{itemize}
+
+\section{Zor Test Problemlerinde Başarısızlık Analizi (\texttt{zor\_testler})}
+Zorluk seviyesi yüksek dört problemde (\texttt{depo\_zor\_01}, \texttt{depo\_02\_zor}, \texttt{depo\_zor\_02}, \texttt{depo\_zor\_03}) evrimsel planlayıcıların davranışı ve başarısızlık nedenleri incelenmiştir:
+
+\begin{itemize}
+    \item \textbf{\texttt{depo\_zor\_01} (Optimal uzunluk: 8):} \texttt{KisitsizDiziGAPlanlayici} \%0'da kalırken, \texttt{HibritDiziGAPlanlayici} \%30 ve \texttt{RastgelePlanlayici} \%20 (ort. uzunluk $35.00 \pm 4.24$) başarıya ulaşabilmiştir. \texttt{TercihTabanliGAPlanlayici} ise \%100 başarı ve optimal uzunluk (8.00) üretmiştir.
+    \item \textbf{\texttt{depo\_02\_zor} ve \texttt{depo\_zor\_02} (Optimal uzunluk: 12):} Plan derinliği 12'ye çıktığında \texttt{Rastgele}, \texttt{Kisitsiz} ve \texttt{Hibrit} planlayıcıların tamamı \%0'a düşmüştür. Dizi temsilinde tek bir geçersiz adım planın kalanını bozduğundan geçerli çözüm bulmak zorlaşmıştır. \texttt{TercihTabanliGAPlanlayici}, \texttt{depo\_02\_zor}'da \%100 ve \texttt{depo\_zor\_02}'de \%80 başarı ile optimal uzunluğu (12.00) korumuştur; \%20'lik düşüş yerel optimuma takılma kaynaklıdır.
+    \item \textbf{\texttt{depo\_zor\_03} (Optimal uzunluk: 18):} Klasik planlayıcının dahi 1098 arama emeği harcadığı bu en zor örnekte diğer tüm evrimsel yöntemler \%0'da kalmıştır. \texttt{TercihTabanliGAPlanlayici} \%40 başarıya ulaşmış, ancak sabit arama emeği (3200) artan kombinatoryal karmaşıklık karşısında yetersiz kaldığından ortalama plan uzunluğu $21.50 \pm 1.91$'e ve süre 1.3888 sn'ye yükselmiştir.
+\end{itemize}
+
+\end{document}

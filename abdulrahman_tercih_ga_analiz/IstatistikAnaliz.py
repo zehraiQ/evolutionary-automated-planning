@@ -18,6 +18,7 @@ import csv
 import json
 import math
 from collections import defaultdict
+from itertools import combinations
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Tuple
 
@@ -109,6 +110,51 @@ def istatistik_hesapla(degerler: List[float]) -> Dict[str, float]:
     }
 
 
+def wilson_basari_guven_araligi(basari: int, toplam: int, z: float = 1.96) -> Dict[str, float]:
+    """Basari oranlari icin Wilson %95 guven araligi."""
+    if toplam <= 0:
+        return {"alt": 0.0, "ust": 0.0}
+    oran = basari / toplam
+    payda = 1.0 + z * z / toplam
+    merkez = (oran + z * z / (2.0 * toplam)) / payda
+    yari = z * math.sqrt((oran * (1.0 - oran) + z * z / (4.0 * toplam)) / toplam) / payda
+    return {"alt": max(0.0, merkez - yari), "ust": min(1.0, merkez + yari)}
+
+
+def kombinasyon(n: int, k: int) -> int:
+    if k < 0 or k > n:
+        return 0
+    k = min(k, n - k)
+    sonuc = 1
+    for i in range(1, k + 1):
+        sonuc = sonuc * (n - k + i) // i
+    return sonuc
+
+
+def fisher_exact_iki_yonlu(a: int, b: int, c: int, d: int) -> float:
+    """2x2 Fisher kesin testinin iki-yonlu p-degeri."""
+    satir1 = a + b
+    satir2 = c + d
+    sutun1 = a + c
+    toplam = satir1 + satir2
+
+    def olasilik(x: int) -> float:
+        y = satir1 - x
+        z = sutun1 - x
+        t = satir2 - z
+        return (
+            kombinasyon(satir1, x)
+            * kombinasyon(satir2, z)
+            / kombinasyon(toplam, sutun1)
+        )
+
+    alt = max(0, sutun1 - satir2)
+    ust = min(satir1, sutun1)
+    olasiliklar = [(x, olasilik(x)) for x in range(alt, ust + 1)]
+    gozlenen = olasilik(a)
+    return min(1.0, sum(p for _, p in olasiliklar if p <= gozlenen + 1e-15))
+
+
 def json_sonuc_dosyalarini_bul() -> List[Path]:
     """
     Proje kok dizinindeki tum 'sonuclar/*.json' dosyalarini otomatik bulur.
@@ -160,6 +206,7 @@ def ozet_istatistikleri_olustur(kayitlar: List[Dict[str, Any]]) -> List[Dict[str
         toplam_n = len(grup)
         basarililar = [k for k in grup if bool(k["hedefe_ulasildi_mi"])]
         basari_orani = (len(basarililar) / toplam_n) * 100.0 if toplam_n else 0.0
+        basari_ga95 = wilson_basari_guven_araligi(len(basarililar), toplam_n)
 
         # Basarili kosular varsa maliyet/uzunluk istatistikleri basarili kosular uzerinden alinir
         kaynak_uzunluk = basarililar if basarililar else grup
@@ -176,6 +223,8 @@ def ozet_istatistikleri_olustur(kayitlar: List[Dict[str, Any]]) -> List[Dict[str
                 "calistirma_sayisi": toplam_n,
                 "basarili_sayisi": len(basarililar),
                 "basari_orani_yuzde": round(basari_orani, 2),
+                "basari_ga95_alt": round(basari_ga95["alt"] * 100.0, 2),
+                "basari_ga95_ust": round(basari_ga95["ust"] * 100.0, 2),
                 "plan_uzunlugu_ort": round(uzunluk_ist["ortalama"], 4),
                 "plan_uzunlugu_std": round(uzunluk_ist["std_sapma"], 4),
                 "plan_uzunlugu_ga95_alt": round(uzunluk_ist["ga_alt"], 4),
@@ -211,9 +260,9 @@ def latex_kaydet(ozet_satirlar: List[Dict[str, Any]], cikti_yolu: Path) -> None:
         "\\caption{Planlayici Performans Ozeti (Ortalama $\\pm$ Std. Sapma ve \\%95 Guven Araligi)}",
         "\\label{tab:planlayici_istatistik_ozeti}",
         "\\resizebox{\\textwidth}{!}{%",
-        "\\begin{tabular}{llccccc}",
+        "\\begin{tabular}{llcccccc}",
         "\\hline",
-        "\\textbf{Planlayici} & \\textbf{Problem} & \\textbf{Basari (\\%)} & \\textbf{Plan Uzunlugu (Ort. $\\pm$ SS)} & \\textbf{Sure (sn) (Ort. $\\pm$ SS)} & \\textbf{Sure \\%95 GA} & \\textbf{Arama Emegi} \\\\",
+        "\\textbf{Planlayici} & \\textbf{Problem} & \\textbf{Basari (\\%)} & \\textbf{Basari \\%95 GA} & \\textbf{Plan Uzunlugu (Ort. $\\pm$ SS)} & \\textbf{Sure (sn) (Ort. $\\pm$ SS)} & \\textbf{Sure \\%95 GA} & \\textbf{Arama Emegi} \\\\",
         "\\hline",
     ]
 
@@ -222,6 +271,7 @@ def latex_kaydet(ozet_satirlar: List[Dict[str, Any]], cikti_yolu: Path) -> None:
         problem = str(s["problem_id"]).replace("_", "\\_")
         satirlar.append(
             f"{planlayici} & {problem} & {s['basari_orani_yuzde']:.1f}\\% & "
+            f"[{s['basari_ga95_alt']:.1f}\\%, {s['basari_ga95_ust']:.1f}\\%] & "
             f"{s['plan_uzunlugu_ort']:.2f} $\\pm$ {s['plan_uzunlugu_std']:.2f} & "
             f"{s['sure_sn_ort']:.4f} $\\pm$ {s['sure_sn_std']:.4f} & "
             f"[{s['sure_sn_ga95_alt']:.4f}, {s['sure_sn_ga95_ust']:.4f}] & "
@@ -309,6 +359,44 @@ def grafikleri_uret(ozet_satirlar: List[Dict[str, Any]], cikti_dizini: Path) -> 
     plt.close()
 
 
+def basari_testleri_uret(kayitlar: List[Dict[str, Any]], cikti_dizini: Path) -> None:
+    """Tum plansiz tohumlar uzerinde Fisher exact ciftlerine gore karsilastirma."""
+    stochastic = [
+        kayit for kayit in kayitlar
+        if kayit["planlayici_adi"] != "KlasikPlanlayici"
+    ]
+    by_planner = defaultdict(list)
+    for kayit in stochastic:
+        by_planner[str(kayit["planlayici_adi"])].append(kayit)
+
+    rows = []
+    pair_count = sum(1 for _ in combinations(sorted(by_planner), 2))
+    for planner_a, planner_b in combinations(sorted(by_planner), 2):
+        success_a = sum(bool(k["hedefe_ulasildi_mi"]) for k in by_planner[planner_a])
+        failure_a = len(by_planner[planner_a]) - success_a
+        success_b = sum(bool(k["hedefe_ulasildi_mi"]) for k in by_planner[planner_b])
+        failure_b = len(by_planner[planner_b]) - success_b
+        p_value = fisher_exact_iki_yonlu(success_a, failure_a, success_b, failure_b)
+        rows.append({
+            "planlayici_a": planner_a,
+            "planlayici_b": planner_b,
+            "basari_a": success_a,
+            "calisma_a": len(by_planner[planner_a]),
+            "basari_b": success_b,
+            "calisma_b": len(by_planner[planner_b]),
+            "fisher_exact_p": round(p_value, 8),
+            "bonferroni_duzeltilmis_p": round(min(1.0, p_value * pair_count), 8),
+        })
+
+    csv_path = cikti_dizini / "basari_anlamlilik_testleri.csv"
+    alanlar = list(rows[0].keys()) if rows else []
+    if alanlar:
+        with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=alanlar)
+            writer.writeheader()
+            writer.writerows(rows)
+
+
 def calistir() -> None:
     CIKTI_DIZINI.mkdir(parents=True, exist_ok=True)
     bulunan_dosyalar = json_sonuc_dosyalarini_bul()
@@ -327,6 +415,7 @@ def calistir() -> None:
 
     csv_kaydet(ozet, csv_yolu)
     latex_kaydet(ozet, tex_yolu)
+    basari_testleri_uret(kayitlar, CIKTI_DIZINI)
     grafikleri_uret(ozet, CIKTI_DIZINI)
 
     print(f"\n[TAMAMLANDI] Toplam {len(ozet)} ozet satir uretildi.")

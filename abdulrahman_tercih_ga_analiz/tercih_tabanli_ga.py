@@ -30,7 +30,7 @@ class TercihTabanliGAParametreleri:
     """Genetik algoritma hiperparametreleri."""
 
     populasyon_boyutu: int = 40
-    nesil_sayisi: int = 80
+    nesil_sayisi: int = 101
     maksimum_adim: int = 40
     turnuva_boyutu: int = 3
     caprazlama_orani: float = 0.85
@@ -146,8 +146,15 @@ class TercihTabanliGAPlanlayici:
 
             populasyon = yeni_populasyon
 
-        calisma_suresi_ms = (time.perf_counter() - baslangic_zamani) * 1000.0
         assert en_iyi_cozum is not None
+        egitim_suresi_sn = time.perf_counter() - baslangic_zamani
+        cikarim_baslangici = time.perf_counter()
+        son_simulasyon = self.motor.plani_simule_et(
+            en_iyi_cozum["plan_adimlari"], hedefte_dur=False
+        )
+        cikarim_suresi_sn = time.perf_counter() - cikarim_baslangici
+        if not son_simulasyon["plan_gecerli_mi"]:
+            raise RuntimeError("Tercih GA nihai plani ortak STRIPS motorunda gecerli degil.")
 
         return {
             "algoritma": "TercihTabanliGAPlanlayici",
@@ -163,7 +170,9 @@ class TercihTabanliGAPlanlayici:
             "toplam_maliyet": en_iyi_cozum["toplam_maliyet"],
             "en_iyi_uygunluk": round(en_iyi_skor, 4),
             "en_iyi_nesil": en_iyi_nesil,
-            "calisma_suresi_ms": round(calisma_suresi_ms, 2),
+            "egitim_suresi_sn": round(egitim_suresi_sn, 6),
+            "cikarim_suresi_sn": round(cikarim_suresi_sn, 6),
+            "toplam_duvar_saati_sn": round(egitim_suresi_sn + cikarim_suresi_sn, 6),
             "plan_adimlari": en_iyi_cozum["plan_adimlari"],
         }
 
@@ -180,5 +189,6 @@ if __name__ == "__main__":
     print(f"[TEST] Plan gecerli mi? -> {sonuc['plan_gecerli_mi']}")
     print(f"[TEST] Plan uzunlugu -> {sonuc['plan_uzunlugu']}")
     print(f"[TEST] En iyi uygunluk -> {sonuc['en_iyi_uygunluk']} (Nesil: {sonuc['en_iyi_nesil']})")
-    print(f"[TEST] Sure (ms) -> {sonuc['calisma_suresi_ms']}")
+    print(f"[TEST] Egitim sure (sn) -> {sonuc['egitim_suresi_sn']}")
+    print(f"[TEST] Cikarim sure (sn) -> {sonuc['cikarim_suresi_sn']}")
     print(f"[TEST] Plan adimlari -> {sonuc['plan_adimlari']}")

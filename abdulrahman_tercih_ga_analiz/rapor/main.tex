@@ -1,0 +1,77 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[turkish]{babel}
+\usepackage{amsmath,amssymb,graphicx,geometry,booktabs}
+\geometry{margin=2.4cm}
+\title{Evrimsel Otomatik Planlama: Dizi ve Tercih Tabanl\i{} Genetik Algoritmaların Klasik STRIPS Planlamasıyla Karşılaştırmalı Değerlendirmesi}
+\author{Abdul Rahman Arour \and Ali \and Zahraa}
+\date{20 Aralık 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Bu çalışma, ortak STRIPS doğrulama motoru üzerinde klasik A*, rastgele yürüyüş,
+kısıtsız dizi GA, hibrit dizi GA ve eylem tercihi GA yaklaşımlarını yedi held-out
+ve zor test probleminde karşılaştırır. Her stokastik yöntem için 10 bağımsız tohum,
+başarı oranı, plan uzunluğu, maliyet, arama emeği, duvar zamanı, Wilson güven aralığı
+ve Fisher kesin testi kullanılır. Evrimsel yöntemlerde eşit 4040 fitness/plan
+değerlendirme bütçesi hedeflenmiştir. Klasik A* için kullanılan sezgisel, her
+problem için bir alt sınır olarak ayrıca Dijkstra optimum değeriyle doğrulanmıştır.
+\end{abstract}
+
+\section{Giriş ve amaç}
+Makale, temsil biçiminin planlama başarısını ve hesaplama maliyetini nasıl etkilediğini
+ölçer. Ortak alanlar Bloklar Dünyası ve Depo Robotu'dur. Hedefe ulaşılan planlar
+ortak motor üzerinde yeniden simüle edilmiştir.
+
+\section{Yöntem}
+Rastgele yürüyüş temel çizgidir. Klasik planlayıcı A* kullanır. Kısıtsız dizi GA
+eylem dizisi üzerinde çaprazlama ve mutasyon uygular. Hibrit dizi GA yalnızca
+uygulanabilir başlangıç eylemlerini üretir ve çaprazlama sonucunu sembolik olarak
+onarır. Tercih GA her grounded eyleme bir ağırlık atar; decoder her adımda yalnızca
+uygulanabilir eylemler içinden en yüksek tercihli eylemi seçer.
+
+\section{Adil deney protokolü}
+\begin{itemize}
+  \item Her stokastik yöntem: 7 problem $\times$ 10 bağımsız seed.
+  \item Dizi GA: 40 birey $\times$ (100 nesil + başlangıç popülasyonu) = 4040 değerlendirme.
+  \item Tercih GA: 40 birey $\times$ 101 nesil = 4040 değerlendirme.
+  \item Plan uzunluğu yalnızca başarılı çalıştırmalar üzerinden; süre tüm çalıştırmalar üzerinden raporlanır.
+  \item Başarı oranları için Wilson \%95 güven aralığı ve Fisher kesin testi uygulanır.
+  \item Eğitim süresi ve nihai plan çıkarımı/simülasyonu ayrık süre alanlarında raporlanır.
+\end{itemize}
+
+\section{A* sezgiselinin güvenli kullanımı}
+Hedef kümesi $G$, mevcut durum $s$ ve eksik hedef sayısı $m=|G-s|$ olsun.
+Etki alanındaki en büyük tek eylem hedef kazanımı $r$ ve en düşük eylem maliyeti
+$c_{\min}$ olarak tanımlanır. Sezgisel
+\[
+h(s)=\left\lceil \frac{m}{r}\right\rceil c_{\min}
+\]
+olarak hesaplanır. Her plan adımının maliyeti en az $c_{\min}$ ve tek adımda
+hedef kazanımı en fazla $r$ olduğundan bu alt sınır hedefe kalan gerçek maliyetin
+üzerine çıkmaz. Her problemde Dijkstra ile hesaplanan optimal başlangıç maliyetiyle
+bu alt sınır karşılaştırılmış ve geçerliliği otomatik test ile korunmuştur.
+
+\input{../sonuclar/analiz_ciktilari/istatistik_ozeti.tex}
+
+\section{Değişken izolasyonu}
+Değişken izolasyonu tabloları ve zor test başarısızlık analizi
+\texttt{ablation\_study.tex} dosyasındadır. Temel karşılaştırma rastgele yürüyüş,
+kısıtsız dizi GA, hibrit dizi GA, tercih tabanlı GA ve klasik A* arasında yapılmıştır.
+
+\section{Literatür ve hipotezler}
+Literatür özeti, araştırma boşluğu, $H_0$, $H_1$ ve alt hipotezler
+\texttt{literatur\_ve\_hipotez.tex} dosyasında ayrıntılı olarak sunulmuştur.
+
+\section{Tekrar üretilebilirlik}
+Problem dosyaları JSON biçimindedir. Ortak sonuç sözleşmesi zorunlu alanları
+tanımlar. İstatistik betiği ham JSON kayıtlarından CSV, LaTeX tablosu ve grafikler
+üretir. Birim testleri motor geçişleri, plan doğrulaması, yasal mutasyon, adil
+arama bütçesi ve sezgisel alt sınırını doğrular.
+
+\bibliographystyle{plain}
+\bibliography{kaynaklar}
+\end{document}

@@ -28,8 +28,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 19,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.000141,
-      "toplam_duvar_saati_sn": 0.000141,
+      "cikarim_suresi_sn": 0.000107,
+      "toplam_duvar_saati_sn": 0.000107,
       "basarisizlik_nedeni": null
     },
     "astar_sonuc": {
@@ -56,10 +56,10 @@
       "plan_uzunlugu": 8,
       "toplam_maliyet": 9.0,
       "gecersiz_eylem_sayisi": 0,
-      "arama_emegi": 19,
+      "arama_emegi": 20,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.000118,
-      "toplam_duvar_saati_sn": 0.000118,
+      "cikarim_suresi_sn": 0.000161,
+      "toplam_duvar_saati_sn": 0.000161,
       "basarisizlik_nedeni": null
     }
   },
@@ -96,8 +96,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 128,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.001192,
-      "toplam_duvar_saati_sn": 0.001192,
+      "cikarim_suresi_sn": 0.000739,
+      "toplam_duvar_saati_sn": 0.000739,
       "basarisizlik_nedeni": null
     },
     "astar_sonuc": {
@@ -128,10 +128,10 @@
       "plan_uzunlugu": 12,
       "toplam_maliyet": 14.0,
       "gecersiz_eylem_sayisi": 0,
-      "arama_emegi": 99,
+      "arama_emegi": 124,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.00129,
-      "toplam_duvar_saati_sn": 0.00129,
+      "cikarim_suresi_sn": 0.002886,
+      "toplam_duvar_saati_sn": 0.002886,
       "basarisizlik_nedeni": null
     }
   },
@@ -174,8 +174,8 @@
       "gecersiz_eylem_sayisi": 0,
       "arama_emegi": 1685,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.020689,
-      "toplam_duvar_saati_sn": 0.020689,
+      "cikarim_suresi_sn": 0.02292,
+      "toplam_duvar_saati_sn": 0.02292,
       "basarisizlik_nedeni": null
     },
     "astar_sonuc": {
@@ -212,10 +212,10 @@
       "plan_uzunlugu": 18,
       "toplam_maliyet": 21.0,
       "gecersiz_eylem_sayisi": 0,
-      "arama_emegi": 1098,
+      "arama_emegi": 1493,
       "egitim_suresi_sn": 0.0,
-      "cikarim_suresi_sn": 0.010611,
-      "toplam_duvar_saati_sn": 0.010611,
+      "cikarim_suresi_sn": 0.04456,
+      "toplam_duvar_saati_sn": 0.04456,
       "basarisizlik_nedeni": null
     }
   }

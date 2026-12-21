@@ -1,0 +1,7 @@
+﻿planlayici_a,planlayici_b,basari_a,calisma_a,basari_b,calisma_b,fisher_exact_p,bonferroni_duzeltilmis_p
+HibritDiziGAPlanlayici,KisitsizDiziGAPlanlayici,20,70,1,70,4.96e-06,2.975e-05
+HibritDiziGAPlanlayici,RastgelePlanlayici,20,70,8,70,0.01903359,0.11420156
+HibritDiziGAPlanlayici,TercihTabanliGAPlanlayici,20,70,62,70,0.0,0.0
+KisitsizDiziGAPlanlayici,RastgelePlanlayici,1,70,8,70,0.0331512,0.19890718
+KisitsizDiziGAPlanlayici,TercihTabanliGAPlanlayici,1,70,62,70,0.0,0.0
+RastgelePlanlayici,TercihTabanliGAPlanlayici,8,70,62,70,0.0,0.0

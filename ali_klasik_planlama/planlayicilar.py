@@ -10,9 +10,27 @@ except ImportError:
     from sembolik_motor import SembolikMotor
 
 
-def _sezgisel_hesapla(durum: FrozenSet[str], hedef: FrozenSet[str]) -> int:
-    """Hedef durumdaki eksik önermelerin sayısını döndürür (admissible heuristic)."""
-    return len(hedef - durum)
+def _sezgisel_hesapla(
+    durum: FrozenSet[str],
+    hedef: FrozenSet[str],
+    motor: SembolikMotor,
+) -> float:
+    """Her eylem maliyeti ve hedef kazancına göre güvenli alt sınır hesabı."""
+    eksik_sayisi = len(hedef - durum)
+    if eksik_sayisi == 0:
+        return 0.0
+
+    eylemler = motor.motor.problem.eylemler
+    en_kucuk_maliyet = min((eylem.maliyet for eylem in eylemler.values()), default=1.0)
+    en_buyuk_hedef_kazanci = max(
+        (len(eylem.eklenen_etkiler & hedef) for eylem in eylemler.values()),
+        default=1,
+    )
+    en_buyuk_hedef_kazanci = max(1, en_buyuk_hedef_kazanci)
+    gerekli_eylem_sayisi = (
+        eksik_sayisi + en_buyuk_hedef_kazanci - 1
+    ) // en_buyuk_hedef_kazanci
+    return float(gerekli_eylem_sayisi * en_kucuk_maliyet)
 
 
 class KlasikPlanlayici:
@@ -83,7 +101,7 @@ class KlasikPlanlayici:
         # Varsayılan: A* Algoritması
         oncelik_kuyrugu: List[Tuple[float, int, FrozenSet[str], List[str], float]] = []
         sayac = 0
-        h0 = _sezgisel_hesapla(baslangic, hedef)
+        h0 = _sezgisel_hesapla(baslangic, hedef, self.motor)
         heapq.heappush(oncelik_kuyrugu, (float(h0), sayac, baslangic, [], 0.0))
 
         while oncelik_kuyrugu:
@@ -105,7 +123,7 @@ class KlasikPlanlayici:
                 if yeni_durum not in ziyaret_edilen or yeni_g < ziyaret_edilen[yeni_durum]:
                     ziyaret_edilen[yeni_durum] = yeni_g
                     sayac += 1
-                    f_degeri = yeni_g + _sezgisel_hesapla(yeni_durum, hedef)
+                    f_degeri = yeni_g + _sezgisel_hesapla(yeni_durum, hedef, self.motor)
                     heapq.heappush(oncelik_kuyrugu, (f_degeri, sayac, yeni_durum, yol + [eylem], yeni_g))
 
         return self._basarisiz_sonuc("Cozum uzayi tukendi", genisletilen_dugum, baslangic_zamani)

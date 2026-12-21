@@ -52,8 +52,9 @@ def sozlesmeye_uygun_kayit_olustur(
 ) -> Dict[str, Any]:
     """Ham GA sonucunu VERI_SOZLESMESI_TR.md JSON semasina donusturur."""
     hedef_tamam = bool(ham_sonuc["hedefe_ulasildi_mi"])
-    cikarim_sn = round(float(ham_sonuc["calisma_suresi_ms"]) / 1000.0, 6)
-    toplam_sn = round(duvar_saati_sn, 6)
+    egitim_sn = float(ham_sonuc["egitim_suresi_sn"])
+    cikarim_sn = float(ham_sonuc["cikarim_suresi_sn"])
+    toplam_sn = round(egitim_sn + cikarim_sn, 6)
 
     if hedef_tamam:
         basarisizlik_nedeni = None
@@ -78,7 +79,7 @@ def sozlesmeye_uygun_kayit_olustur(
         "toplam_maliyet": float(ham_sonuc["toplam_maliyet"]),
         "gecersiz_eylem_sayisi": int(ham_sonuc["gecersiz_eylem_sayisi"]),
         "arama_emegi": int(parametreler.populasyon_boyutu * parametreler.nesil_sayisi),
-        "egitim_suresi_sn": 0.0,
+        "egitim_suresi_sn": egitim_sn,
         "cikarim_suresi_sn": cikarim_sn,
         "toplam_duvar_saati_sn": toplam_sn,
         "basarisizlik_nedeni": basarisizlik_nedeni,

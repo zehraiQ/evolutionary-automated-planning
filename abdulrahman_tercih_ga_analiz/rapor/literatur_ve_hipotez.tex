@@ -60,6 +60,13 @@ Belirlenen araştırma boşluğu doğrultusunda, projemiz kapsamında \texttt{Is
     \item \textbf{$H_{1c}$ (İstatistiksel Doğrulama):} Tüm hipotezler, her problem için en az 10 bağımsız rastgele tohum (\textit{seed}) üzerinden hesaplanan \textbf{Ortalama}, \textbf{Standart Sapma} ve \textbf{\%95 Güven Aralığı} değerleri ile (\texttt{istatistik\_ozeti.csv} ve \texttt{istatistik\_ozeti.tex}) doğrulanacaktır.
 \end{itemize}
 
+\subsection{İstatistiksel Karar Kuralları}
+Başarı oranı ikili sonuçlara bağlıdır. Her oran için Wilson \%95 güven aralığı
+hesaplanır. İki planlayıcının başarısını karşılaştırmak için tek tablolu Fisher
+kesin testi uygulanır. Aynı problem kümesi üzerinde birden çok ikili karşılaştırma
+kurulursa Bonferroni düzeltmesi raporlanır. Süre ve plan uzunluğu için Student
+t dağılımına dayanan güven aralığı kullanılır.
+
 \bibliographystyle{plain}
 \bibliography{kaynaklar}
 

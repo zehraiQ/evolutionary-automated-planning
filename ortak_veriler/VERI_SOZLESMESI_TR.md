@@ -46,3 +46,10 @@ Her ekip üyesi, çalıştırdığı planlayıcının çıktısını aşağıdak
 - `egitim_suresi_sn`: Populasyon olusturma, evrim, onarma ve uygunluk degerlendirmeleri icin harcanan sure.
 - `cikarim_suresi_sn`: Secilen son planin ortak STRIPS motoruyla simule edilip dogrulanmasi icin harcanan sure; egitim suresine dahil edilmez.
 - `toplam_duvar_saati_sn`: Egitim ve cikarim surelerinin toplami.
+
+## 4. Evrimsel adil butce ve istatistik
+- Evrimsel planlayicilar esdeger fitness degerlendirme butcesi kullanmalidir.
+- Stokastik planlayicilar en az 10 bagimsiz seed ile calistirilmalidir.
+- Basari oranlari %95 Wilson guven araligi ile raporlanmalidir.
+- Planlayicilar arasi basarilar Fisher kesin testi ile karsilastirilmalidir.
+- Birden fazla cift karsilastirilirsa Bonferroni duzeltilmis p-degeri raporlanmalidir.

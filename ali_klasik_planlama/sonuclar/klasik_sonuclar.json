@@ -23,8 +23,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 14,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000339,
-    "toplam_duvar_saati_sn": 0.000339,
+    "cikarim_suresi_sn": 0.000267,
+    "toplam_duvar_saati_sn": 0.000267,
     "basarisizlik_nedeni": null
   },
   {
@@ -49,8 +49,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 8,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 5.8e-05,
-    "toplam_duvar_saati_sn": 5.8e-05,
+    "cikarim_suresi_sn": 8e-05,
+    "toplam_duvar_saati_sn": 8e-05,
     "basarisizlik_nedeni": null
   },
   {
@@ -79,8 +79,8 @@
     "gecersiz_eylem_sayisi": 0,
     "arama_emegi": 33,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000384,
-    "toplam_duvar_saati_sn": 0.000384,
+    "cikarim_suresi_sn": 0.000623,
+    "toplam_duvar_saati_sn": 0.000623,
     "basarisizlik_nedeni": null
   },
   {
@@ -111,10 +111,10 @@
     "plan_uzunlugu": 12,
     "toplam_maliyet": 14.0,
     "gecersiz_eylem_sayisi": 0,
-    "arama_emegi": 99,
+    "arama_emegi": 124,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000899,
-    "toplam_duvar_saati_sn": 0.000899,
+    "cikarim_suresi_sn": 0.002829,
+    "toplam_duvar_saati_sn": 0.002829,
     "basarisizlik_nedeni": null
   },
   {
@@ -141,10 +141,10 @@
     "plan_uzunlugu": 8,
     "toplam_maliyet": 9.0,
     "gecersiz_eylem_sayisi": 0,
-    "arama_emegi": 19,
+    "arama_emegi": 20,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000133,
-    "toplam_duvar_saati_sn": 0.000133,
+    "cikarim_suresi_sn": 0.000166,
+    "toplam_duvar_saati_sn": 0.000166,
     "basarisizlik_nedeni": null
   },
   {
@@ -175,10 +175,10 @@
     "plan_uzunlugu": 12,
     "toplam_maliyet": 14.0,
     "gecersiz_eylem_sayisi": 0,
-    "arama_emegi": 99,
+    "arama_emegi": 124,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.000894,
-    "toplam_duvar_saati_sn": 0.000894,
+    "cikarim_suresi_sn": 0.001772,
+    "toplam_duvar_saati_sn": 0.001772,
     "basarisizlik_nedeni": null
   },
   {
@@ -215,10 +215,10 @@
     "plan_uzunlugu": 18,
     "toplam_maliyet": 21.0,
     "gecersiz_eylem_sayisi": 0,
-    "arama_emegi": 1098,
+    "arama_emegi": 1493,
     "egitim_suresi_sn": 0.0,
-    "cikarim_suresi_sn": 0.014591,
-    "toplam_duvar_saati_sn": 0.014591,
+    "cikarim_suresi_sn": 0.039259,
+    "toplam_duvar_saati_sn": 0.039259,
     "basarisizlik_nedeni": null
   }
 ]
